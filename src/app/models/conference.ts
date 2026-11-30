@@ -1,3 +1,4 @@
+
 class conference {
   title: string;
   description: string;

@@ -1,0 +1,28 @@
+.not-found-page {
+  min-height: 70vh;
+}
+
+.error-code {
+  font-size: 9rem;
+  font-weight: 800;
+  color: #0d6efd;
+  line-height: 1;
+  margin-bottom: 0.5rem;
+  text-shadow: 4px 4px 0 #dbe7ff;
+}
+
+.btn-primary {
+  border-radius: 30px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-primary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 .4rem .9rem rgba(13, 110, 253, .35);
+}
+
+@media (max-width: 576px) {
+  .error-code {
+    font-size: 6rem;
+  }
+}

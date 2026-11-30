@@ -4,6 +4,7 @@ import { CommonModule } from '@angular/common';
 
 @Component({
   selector: 'app-home',
+  standalone: true,
   imports: [FormsModule, CommonModule],
   templateUrl: './home.html',
   styleUrl: './home.css',
